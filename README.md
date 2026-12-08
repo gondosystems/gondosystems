@@ -8,8 +8,8 @@ and desktop.
 
 ## Wildlife monitoring & conservation
 
-A core use case for this GCS is conservation field operations in southern
-Africa — Hwange National Park and beyond:
+A core use case for this GCS is conservation field operations in the
+Kavango–Zambezi Transfrontier Conservation Area:
 
 - **Anti-poaching patrols** — waypoint patrol grids over high-risk areas
 - **Aerial game counts** — lawnmower transect surveys for population estimates
@@ -37,6 +37,21 @@ and tlog flight logging for post-mission reporting.
 ## Stack
 
 Qt 6 · QML · C++17 · CMake/Ninja · MAVLink (common + ardupilotmega) · GStreamer
+
+## Free tools & giveaways worth knowing
+
+- **Qt for Open Source** — the Qt Company grants *free commercial Qt
+  licenses* to qualifying open-source projects (removes the LGPL/iOS
+  linking headache): https://www.qt.io/qt-for-open-source-development
+- **Qt Creator** — free, and the fastest way to build/debug this codebase
+- **ArduPilot SITL** — a full simulated drone in Docker, free; our MAVLink
+  adapter is tested against it without needing hardware
+- **MAVSDK** — Dronecode's C++ MAVLink library, Apache-2.0, if you want a
+  head start on protocol handling
+- **QGroundControl source** — GPL, the best existing blueprint for a
+  Qt-based GCS (study it, don't ship it unless GPL works for you)
+- **OpenStreetMap / offline tiles** — free tile sources for areas with no
+  connectivity; critical for field ops
 
 ## Contributing
 
