@@ -9,7 +9,7 @@ and desktop.
 ## Wildlife monitoring & conservation
 
 A core use case for this GCS is conservation field operations in the
-Kavango–Zambezi Transfrontier Conservation Area:
+KAZA TFCA:
 
 - **Anti-poaching patrols** — waypoint patrol grids over high-risk areas
 - **Aerial game counts** — lawnmower transect surveys for population estimates
