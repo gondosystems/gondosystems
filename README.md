@@ -1,11 +1,11 @@
 # Gondotech
 
+**English** | [Português](https://github.com/Gondotech/gondotech/blob/main/README.pt.md)
+
 Ground control software for drones — built on Qt 6, QML, and MAVLink.
 
 A cross-platform ground control station (GCS) for MAVLink-compatible and
 custom airframes. One codebase targets Android, iOS, and desktop.
-
-*[Versão em português](README.pt.md)*
 
 ## Wildlife monitoring & conservation
 

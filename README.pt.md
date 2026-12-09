@@ -1,5 +1,7 @@
 # Gondotech
 
+[English](https://github.com/Gondotech) | **Português**
+
 Software de estação de controlo terrestre para drones — desenvolvido em
 Qt 6, QML e MAVLink.
 
