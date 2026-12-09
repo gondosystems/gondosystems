@@ -1,6 +1,6 @@
-# Gondotech
+# Gondosystems
 
-[English](https://github.com/Gondotech) | **Português**
+[English](https://github.com/gondosystems) | **Português**
 
 Software de estação de controlo terrestre para drones — desenvolvido em
 Qt 6, QML e MAVLink.
@@ -33,7 +33,7 @@ para relatórios pós-missão.
 
 | Projeto | Descrição | Estado |
 |---------|-----------|--------|
-| **gondotech-gcs** | Estação de controlo terrestre em Qt 6 / QML: HUD FPV, sticks virtuais, planeamento de missões, telemetria, arquitetura de adaptadores de protocolo (MAVLink primeiro) | Em desenvolvimento |
+| **gondosystems-gcs** | Estação de controlo terrestre em Qt 6 / QML: HUD FPV, sticks virtuais, planeamento de missões, telemetria, arquitetura de adaptadores de protocolo (MAVLink primeiro) | Em desenvolvimento |
 
 ## Código aberto em que nos baseamos
 
