@@ -1,36 +1,41 @@
 # Gondosystems
 
-**English** | [Português](https://github.com/gondosystems/gondosystems/blob/main/README.pt.md)
+Software ye ground control station ye drones — yakavakirwa pa Qt 6,
+QML ne MAVLink.
 
-Ground control software for drones — built on Qt 6, QML, and MAVLink.
+Ground control station (GCS) inoshanda pamaplatform akasiyana ye drones
+dzino shandisa MAVLink uye airframes dzakagadzirwa nechizvarwa. Codebase
+imwe chete inoshanda pa Android, iOS ne desktop.
 
-A cross-platform ground control station (GCS) for MAVLink-compatible and
-custom airframes. One codebase targets Android, iOS, and desktop.
+## Kutarisa uye kuchengetedza mhuka dzesango
 
-## Wildlife monitoring & conservation
+Basa guru re GCS iri nderekuita mabasa ekuchengetedza zvipembenene
+muZambezi:
 
-A core use case for this GCS is conservation field operations in the
-Zambezi:
+- **Mapatrol ekurwisa kupondaura mhuka** — patrol grids pamatunhu
+  ane njodzi huru
+- **Kuverenga mhuka kubva mudenga** — transect surveys kuti tizive
+  huwandu hwemhuka
+- **Kutarisa zvisipili nemageza emvura** — ndege dzinoongorora panguva
+  yechirimo
+- **Kutevera mhuka dzine ma-radio collars** — kutungamirira ku
+  coordinates e beacon
+- **Mhinduro yekukurumidza** — FPV investigation yemashoko emaranger
 
-- **Anti-poaching patrols** — waypoint patrol grids over high-risk areas
-- **Aerial game counts** — lawnmower transect surveys for population estimates
-- **Waterhole & pan monitoring** — scheduled observation flights in dry season
-- **Radio-collared animal tracking** — guided flight toward beacon coordinates
-- **Rapid response** — manual FPV investigation of ranger reports
+Chokwadi chemumunda ndicho chinotungamira dhizaini: map tiles e
+offline (hapana network musango), MAVLink pamafuti emaradio anokwira
+kure, video pipeline inogona kushandisa thermal camera, uye tlog
+flight logging yemaripoti mushure memission.
 
-Field realities drive the design: offline map tiles (no cell coverage in the
-bush), MAVLink over long-range radio modems, thermal-capable video pipeline,
-and tlog flight logging for post-mission reporting.
+## Mapurojekiti
 
-## Projects
+| Purojekiti | Tsananguro | Mamiriro |
+|------------|------------|----------|
+| **gondosystems-gcs** | Qt 6 / QML ground control station: FPV HUD, virtual sticks, mission planning, telemetry, protocol-adapter architecture (MAVLink kutanga) | Ichiri kuvakwa |
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| **gondosystems-gcs** | Qt 6 / QML ground control station: FPV HUD, virtual sticks, mission planning, telemetry, protocol-adapter architecture (MAVLink first) | In development |
+## Open source yatinoshandisa
 
-## Open source we build on
-
-- [mavlink/mavlink](https://github.com/mavlink/mavlink) — the protocol
+- [mavlink/mavlink](https://github.com/mavlink/mavlink) — protocol
 - [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot) — flight stack + SITL simulator
 - [mavlink/qgroundcontrol](https://github.com/mavlink/qgroundcontrol) — reference GCS architecture
 - [qt](https://www.qt.io) — Qt 6 / QtQuick / QtLocation
@@ -39,8 +44,8 @@ and tlog flight logging for post-mission reporting.
 
 Qt 6 · QML · C++17 · CMake/Ninja · MAVLink (common + ardupilotmega) · GStreamer
 
-## Contributing
+## Kubatsira
 
-Open an issue or discussion on any repo. The GCS is currently in early
-development — the mock-adapter architecture makes it possible to build and
-test the full UI without hardware.
+Vhura issue kana discussion pa chero repo. GCS iri pakuvakwa
+kwekutanga — mock-adapter architecture inobvumidza kuvaka nekuyedza
+UI yese pasina hardware chaiyo.
